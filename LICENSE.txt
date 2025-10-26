@@ -1,0 +1,21 @@
+Client Proofing Helper v0.4.0
+Copyright (c) 2025 Andrzej Kotas / FotoAsystent.pl
+
+Niniejsza wtyczka jest udostępniana bezpłatnie do użytku
+prywatnego i komercyjnego, z zachowaniem informacji o autorze.
+
+DOZWOLONE:
+- korzystanie w celach prywatnych i zawodowych,
+- modyfikacja kodu na własne potrzeby,
+- dołączanie wtyczki do projektów niekomercyjnych,
+- publikacja z zachowaniem informacji o autorze i źródle.
+
+ZABRONIONE:
+- odsprzedaż lub komercyjna dystrybucja wtyczki w niezmienionej formie,
+- usuwanie lub ukrywanie oznaczeń autorstwa.
+
+Wtyczka jest dostarczana „TAK JAK JEST”, bez jakiejkolwiek gwarancji.
+Autor nie ponosi odpowiedzialności za szkody powstałe w wyniku jej użycia.
+
+Link do projektu:
+https://fotoasystent.pl
